@@ -1,0 +1,77 @@
+Starting on GPU 0
+Methods: ['scratch']
+Label fractions: [0.5, 1.0]
+Batch size: 32
+Epochs: 50
+Patience: 10
+Mixed precision: True
+
+======================================================================
+GPU 0: Running methods ['scratch']
+======================================================================
+
+SCRATCH | 50% labels
+  Fold 0 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 13 (best: 3)
+→ 4.5min | Val: 0.576 | Test: 0.354 | F1: 0.210
+  Fold 1 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 23 (best: 13)
+→ 7.5min | Val: 0.485 | Test: 0.476 | F1: 0.283
+  Fold 2 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 27 (best: 17)
+→ 8.5min | Val: 0.424 | Test: 0.305 | F1: 0.213
+  Fold 3 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 23 (best: 13)
+→ 6.5min | Val: 0.485 | Test: 0.439 | F1: 0.327
+  Fold 4 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 12 (best: 2)
+→ 4.0min | Val: 0.424 | Test: 0.358 | F1: 0.207
+
+SCRATCH | 100% labels
+  Fold 0 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 16 (best: 6)
+→ 7.7min | Val: 0.439 | Test: 0.366 | F1: 0.252
+  Fold 1 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 13 (best: 3)
+→ 6.6min | Val: 0.394 | Test: 0.293 | F1: 0.175
+  Fold 2 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 15 (best: 5)
+→ 7.2min | Val: 0.379 | Test: 0.293 | F1: 0.137
+  Fold 3 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 11 (best: 1)
+→ 5.4min | Val: 0.348 | Test: 0.354 | F1: 0.132
+  Fold 4 inbreast_5fold_PARALLEL.py:179: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler() if use_amp else None
+inbreast_5fold_PARALLEL.py:188: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+      Early stop @ epoch 12 (best: 2)
+→ 5.8min | Val: 0.439 | Test: 0.284 | F1: 0.158
+
+✓ GPU 1 complete! Saved to ../results_5fold_parallel/results_gpu1.json
